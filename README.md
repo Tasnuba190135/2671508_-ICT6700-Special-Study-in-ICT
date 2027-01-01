@@ -2,7 +2,7 @@
 
 **Student ID:** 2671508
 
-**Course:** ICT 6700 — Special Study in Information and Communication Technology - Federated AI Security for Healthcare
+**Course:** ICT 6700 - Special Study in Information and Communication Technology - Federated AI Security for Healthcare
 
 ## Assignment 1: Heart Disease Prediction Using Machine Learning
 
